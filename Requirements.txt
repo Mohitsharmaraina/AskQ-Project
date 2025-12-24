@@ -1,0 +1,16 @@
+# --- Backend (Kaggle/Server) ---
+fastapi
+uvicorn
+pyngrok
+python-multipart
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+huggingface_hub
+pillow
+
+# --- Frontend (Streamlit) ---
+streamlit
+requests

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+
+  <!-- Colorful ring -->
+  <g fill="none" stroke-width="6" stroke-linecap="round">
+    <!-- Blue -->
+    <path d="M32 8
+             A24 24 0 0 1 56 32" stroke="#1A73E8"></path>
+    <!-- Red -->
+    <path d="M56 32
+             A24 24 0 0 1 36 56" stroke="#EA4335"></path>
+    <!-- Yellow -->
+    <path d="M36 56
+             A24 24 0 0 1 8 36" stroke="#FBBC05"></path>
+    <!-- Green -->
+    <path d="M8 36
+             A24 24 0 0 1 32 8" stroke="#34A853"></path>
+  </g>
+
+  <!-- Handle -->
+  <line x1="44" y1="44" x2="60" y2="60" stroke="#1A73E8" stroke-width="6" stroke-linecap="round"></line>
+</svg>

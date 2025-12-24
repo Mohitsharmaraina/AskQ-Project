@@ -1,0 +1,31 @@
+# --- AI & Model Files (Crucial) ---
+model_offload/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.engine
+checkpoint-*/
+runs/
+
+# --- Environment & Tokens ---
+.env
+token.txt
+secrets.json
+.streamlit/secrets.toml
+ngrok.yml
+
+# --- Python System Files ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
